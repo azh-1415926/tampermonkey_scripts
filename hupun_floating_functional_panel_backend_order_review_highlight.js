@@ -1,5 +1,5 @@
 // ==UserScript==
-// @name         万里牛表格行高亮 - 嵌入版（支持地址标记）
+// @name         万里牛悬浮功能面板-订单审核-表格高亮标记
 // @namespace    https://example.com/hupun-highlight
 // @version      1.0.0
 // @description  按钮在“确认审核”行末尾，支持标签匹配 + 收货地址关键字标记（新疆深红、西藏浅红等）
