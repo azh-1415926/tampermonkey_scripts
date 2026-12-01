@@ -1,5 +1,5 @@
 // ==UserScript==
-// @name         悬浮功能面板 - 波次打单执行端
+// @name         万里牛悬浮功能面板-波次打单执行端
 // @namespace    https://example.com/tm-panel
 // @version      1.2.0
 // @description  在“波次打单” iframe 内运行，向主面板上报 UI 配置并按承运商 / 拣货区域执行波次（含每页500条设置 + 表头排序 + 确认打单 / 全选+快递单；承运商/拣货区域支持“空”=不选；面板按钮可勾选隐藏）
