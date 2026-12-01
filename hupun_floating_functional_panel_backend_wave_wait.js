@@ -1,5 +1,5 @@
 // ==UserScript==
-// @name         待分配订单提取器（嵌入主面板 · 全列扫描 · 时间排序）
+// @name         万里牛悬浮功能面板-待分配（订单信息提取器）
 // @namespace    https://example.com/wave-wait
 // @version      1.2.0
 // @description  待分配订单抓取/导出；全列扫描；记忆列选择；按下单时间排序
