@@ -1,5 +1,5 @@
 // ==UserScript==
-// @name         万里牛订单审核 - 商品信息悬浮展示框
+// @name         万里牛悬浮功能面板-订单审核-商品信息悬浮展示框
 // @namespace    https://example.com/hupun-goods-panel
 // @version      1.1.0
 // @description  悬浮窗实时展示商品图片 / 店铺名 / 商品名称 / 商品编码 / 商品规格，可拖动、可缩放，点击文本复制
